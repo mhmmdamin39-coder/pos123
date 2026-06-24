@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pickup Pos Helper</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <img src="https://lokerbumn.com/wp-content/uploads/2024/03/PT-Pos-Indonesia-Persero.jpg" alt="Logo" class="logo">
+            <div>
+                <h2>Pickup List</h2>
+                <div id="stats">Total: 0 | Sisa: 0</div>
+            </div>
+            <button id="themeToggle" class="icon-btn">🌓</button>
+        </header>
+
+        <table id="packageTable">
+            <thead>
+                <tr><th>No</th><th>Nama Seller</th><th>Jumlah Paket</th><th>Keterangan</th><th>✓(sukses jemput)</th><th>Hapus</th></tr>
+            </thead>
+            <tbody id="packageList"></tbody>
+        </table>
+        
+        <button id="copyBtn" onclick="copyLaporan()">📋 Salin Laporan ke WA</button>
+    </div>
+
+    <button id="openModalBtn" class="float-btn">+</button>
+
+    <div id="inputModal" class="modal">
+        <div class="modal-content">
+            <h3>Tambah Paket Baru</h3>
+            <input type="text" id="name" placeholder="Nama Seller/Paket">
+            <input type="number" id="qty" placeholder="Jumlah">
+            <input type="text" id="note" placeholder="Keterangan">
+            <div class="modal-actions">
+                <button id="closeModalBtn" class="btn-secondary">Batal</button>
+                <button id="addBtn" class="btn-primary">Simpan</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
